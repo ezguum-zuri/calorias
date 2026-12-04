@@ -834,6 +834,11 @@ const RAW = [
 ['Raviolis','ravioli with sauce',170,24,7,5,300],
 ['Tortellini','tortellini with cream sauce',190,24,8,7,300],
 ['Ñoquis','gnocchi with tomato sauce',140,26,3.5,2.5,300],
+['Costilla asada','roasted pork ribs',275,0,22,20.5,250],
+['Pimientos asados','roasted red peppers with olive oil',60,6,1,3.5,100],
+['Lomo de cerdo a la plancha','grilled pork loin',160,0,26,6,150],
+['Secreto ibérico','grilled iberian pork secreto',300,0,18,25,200],
+['Panceta a la plancha','grilled pork belly',450,0,14,44,100],
 ];
 const FOODS = RAW.map(([n,en,kcal,c,p,f,g,u,un],i)=>({k:'b'+i,n,en,kcal,c,p,f,g,u,un}));
 const SIG = 'v2-' + FOODS.length + '-' + [...FOODS.map(f=>f.en).join('|')].reduce((h,ch)=>(h*31+ch.charCodeAt(0))|0,7);
