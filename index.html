@@ -839,6 +839,10 @@ const RAW = [
 ['Lomo de cerdo a la plancha','grilled pork loin',160,0,26,6,150],
 ['Secreto ibérico','grilled iberian pork secreto',300,0,18,25,200],
 ['Panceta a la plancha','grilled pork belly',450,0,14,44,100],
+['Txistorra','txistorra thin basque sausage fried',380,2,15,35,60],
+['Morcilla','blood sausage morcilla',380,15,15,29,60],
+['Salchichas frescas','fresh pork sausages fried',260,2,14,22,50,50,'salchicha|salchichas'],
+['Longaniza','longaniza cured sausage',400,2,20,35,50],
 ];
 const FOODS = RAW.map(([n,en,kcal,c,p,f,g,u,un],i)=>({k:'b'+i,n,en,kcal,c,p,f,g,u,un}));
 const SIG = 'v2-' + FOODS.length + '-' + [...FOODS.map(f=>f.en).join('|')].reduce((h,ch)=>(h*31+ch.charCodeAt(0))|0,7);
