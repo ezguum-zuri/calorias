@@ -843,6 +843,10 @@ const RAW = [
 ['Morcilla','blood sausage morcilla',380,15,15,29,60],
 ['Salchichas frescas','fresh pork sausages fried',260,2,14,22,50,50,'salchicha|salchichas'],
 ['Longaniza','longaniza cured sausage',400,2,20,35,50],
+['Alitas de pollo asadas','roasted chicken wings',254,0,24,17,25,25,'alita|alitas'],
+['Alitas de pollo barbacoa / fritas','fried barbecue chicken wings',290,8,22,19,25,25,'alita|alitas'],
+['Muslo de pollo asado','roasted chicken drumstick',215,0,27,11.5,75,75,'muslo|muslos'],
+['Contramuslo de pollo asado','roasted chicken thigh',230,0,25,14,90,90,'contramuslo|contramuslos'],
 ];
 const FOODS = RAW.map(([n,en,kcal,c,p,f,g,u,un],i)=>({k:'b'+i,n,en,kcal,c,p,f,g,u,un}));
 const SIG = 'v2-' + FOODS.length + '-' + [...FOODS.map(f=>f.en).join('|')].reduce((h,ch)=>(h*31+ch.charCodeAt(0))|0,7);
