@@ -850,6 +850,8 @@ const RAW = [
 ['Patata asada','baked potato with skin',93,21,2.5,0.1,200,200,'patata|patatas'],
 ['Patatas asadas con aceite (gajos)','roasted potato wedges with olive oil',150,22,2.5,6,200],
 ['Patatas panaderas','sliced potatoes baked with onion and olive oil',130,18,2,5.5,200],
+['Pimientos rellenos de bacalao','piquillo peppers stuffed with cod in bechamel sauce',140,10,8,7.5,45,45,'pimiento|pimientos'],
+['Pimientos rellenos de carne','piquillo peppers stuffed with minced meat',165,8,10,10.5,45,45,'pimiento|pimientos'],
 ];
 const FOODS = RAW.map(([n,en,kcal,c,p,f,g,u,un],i)=>({k:'b'+i,n,en,kcal,c,p,f,g,u,un}));
 const SIG = 'v2-' + FOODS.length + '-' + [...FOODS.map(f=>f.en).join('|')].reduce((h,ch)=>(h*31+ch.charCodeAt(0))|0,7);
