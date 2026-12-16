@@ -871,6 +871,8 @@ const RAW = [
 ['Almejas a la marinera','clams in marinera sauce',110,5,13,4,200],
 ['Navajas a la plancha','grilled razor clams',90,2,16,1.5,150],
 ['Merluza a la plancha','grilled hake fillet',95,0,18,2.5,180],
+['Anchoas en aceite (filete)','canned salted anchovy fillets in olive oil',210,0,29,10,4,4,'filete|filetes'],
+['Anchoas frescas (boquerones) a la plancha','grilled fresh anchovies',130,0,20,5,150],
 ];
 const FOODS = RAW.map(([n,en,kcal,c,p,f,g,u,un],i)=>({k:'b'+i,n,en,kcal,c,p,f,g,u,un}));
 const SIG = 'v2-' + FOODS.length + '-' + [...FOODS.map(f=>f.en).join('|')].reduce((h,ch)=>(h*31+ch.charCodeAt(0))|0,7);
